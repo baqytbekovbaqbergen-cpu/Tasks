@@ -1,2 +1,4 @@
-for i in range(1,11):
-    print(2*i)
+num = float(input())
+if num >1000:
+    num = num *0.9
+print(num)
