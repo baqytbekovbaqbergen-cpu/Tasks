@@ -1,3 +1,3 @@
-for i in range(2,11):
-    if i%2==0:
-        print(i)
+word = input()
+if "a" in word:
+    print("Найдена")
