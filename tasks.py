@@ -1,5 +1,2 @@
-num =int(input())
-while num <100:
-    num *=2
-
-print(num)
+a= input()
+print(f"{a}{a}")
