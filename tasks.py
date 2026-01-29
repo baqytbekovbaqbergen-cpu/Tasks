@@ -1,5 +1,3 @@
-num =int(input())
-while num <100:
-    num *=2
-
-print(num)
+num = int(input())
+if not num:
+    print("Это ноль")
