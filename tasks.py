@@ -1,3 +1,4 @@
-word = input()
-if "a" in word:
-    print("Найдена")
+while True:
+    a = input()
+    if a == "стоп":
+        break
