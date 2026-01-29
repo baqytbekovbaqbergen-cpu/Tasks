@@ -1,5 +1,2 @@
-a = input()
-if a != "admin":
-    print("Доступ Запрещен")
-else:
-    print("Досуп Разрешен")
+for i in range(1,5):
+    print(i**2)
