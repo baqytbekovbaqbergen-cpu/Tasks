@@ -1,3 +1,5 @@
-a = float(input())
-b = float(input())
-print(float((a+b)/2))
+a = input()
+if a != "admin":
+    print("Доступ Запрещен")
+else:
+    print("Досуп Разрешен")
