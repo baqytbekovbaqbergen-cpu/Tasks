@@ -1,3 +1,5 @@
-a = int(input())
-b = int(input())
-print(f"Сумма {a} и {b} равна {a+b}")
+n = int(input())
+if n >=10 and n <=20:
+    print("В диапозоне")
+else:
+    print("Не в диапозоне")
