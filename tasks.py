@@ -1,4 +1,7 @@
-num = float(input())
-if num >1000:
-    num = num *0.9
-print(num)
+num = int(input())
+if num == 5:
+    print("Отлично")
+elif num ==4:
+    print("Хорошо")
+else:
+    print("Старайся")
