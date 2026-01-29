@@ -1,2 +1,5 @@
 num = int(input())
-print(f"Квадрат числа {num}, равно {num**2}")
+if num >=18:
+    print("Доступ разрешен")
+else:
+    print("Маловат еще")
