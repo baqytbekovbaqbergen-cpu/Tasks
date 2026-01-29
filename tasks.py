@@ -1,4 +1,3 @@
-a = int(input())
-while a >=0:
-    print(a)
-    a-=1
+a = float(input())
+b = float(input())
+print(float((a+b)/2))
