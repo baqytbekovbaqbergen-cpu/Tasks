@@ -1,5 +1,4 @@
+word = input()
 num = int(input())
-if num >=18:
-    print("Доступ разрешен")
-else:
-    print("Маловат еще")
+for i in range(num):
+    print(word)
