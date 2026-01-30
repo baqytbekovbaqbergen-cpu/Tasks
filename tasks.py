@@ -1,3 +1,2 @@
-a= int(input())
-if a%2==0 or a%5==0:
-    print("подходит")
+a= input()
+print(f"Первая буква: {a[0]}")
