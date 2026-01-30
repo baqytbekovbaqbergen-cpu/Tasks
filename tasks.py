@@ -1,3 +1,5 @@
-a= input().lower()
-if a[0]=="а":
-    print("Первая буква А")
+a= int(input())
+if a == 7:
+    print("Счастливое число!")
+else:
+    print("Обычное число")
