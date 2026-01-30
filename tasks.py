@@ -1,5 +1,6 @@
 a= int(input())
-if a == 7:
-    print("Счастливое число!")
+b = int(input())
+if a>b:
+    print(a-b)
 else:
-    print("Обычное число")
+    print(b-a)
