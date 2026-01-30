@@ -1,2 +1,3 @@
-a= input()
-print(f"Первая буква: {a[0]}")
+a= input().lower()
+if a[0]=="а":
+    print("Первая буква А")
